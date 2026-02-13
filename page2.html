@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>OUR ALBUM 💕</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="gallery-body">
+  <script>
+    // Password check — redirect if not unlocked
+    if (sessionStorage.getItem("valentineUnlocked") !== "true") {
+      window.location.href = "index.html";
+    }
+  </script>
+
+  <!-- Floating Hearts Background -->
+  <div class="hearts-bg" id="heartsBg"></div>
+
+  <!-- Gallery Header -->
+  <div class="gallery-header">
+    <h1>OUR ALBUM 💕</h1>
+    <p>Every moment with you is my favorite 🥰</p>
+  </div>
+
+  <!-- Photo / Video Gallery (Masonry) -->
+  <div class="gallery-grid">
+    <div class="gallery-item"><img src="Media/img1.jpeg" alt="Memory" loading="lazy" /></div>
+    <div class="gallery-item"><img src="Media/img2.jpeg" alt="Memory" loading="lazy" /></div>
+    <div class="gallery-item"><img src="Media/img3.jpeg" alt="Memory" loading="lazy" /></div>
+    <div class="gallery-item"><img src="Media/img4.jpeg" alt="Memory" loading="lazy" /></div>
+    <div class="gallery-item"><img src="Media/img5.jpeg" alt="Memory" loading="lazy" /></div>
+    <div class="gallery-item"><img src="Media/img6.jpeg" alt="Memory" loading="lazy" /></div>
+    <div class="gallery-item"><img src="Media/img7.jpeg" alt="Memory" loading="lazy" /></div>
+    <div class="gallery-item"><img src="Media/img8.jpeg" alt="Memory" loading="lazy" /></div>
+    <div class="gallery-item"><img src="Media/img9.jpeg" alt="Memory" loading="lazy" /></div>
+    <div class="gallery-item"><img src="Media/img10.jpeg" alt="Memory" loading="lazy" /></div>
+    <div class="gallery-item"><img src="Media/img11.jpeg" alt="Memory" loading="lazy" /></div>
+    <div class="gallery-item"><img src="Media/img12.jpeg" alt="Memory" loading="lazy" /></div>
+    <div class="gallery-item"><img src="Media/img13.jpeg" alt="Memory" loading="lazy" /></div>
+    <div class="gallery-item"><img src="Media/img14.jpeg" alt="Memory" loading="lazy" /></div>
+    <div class="gallery-item"><img src="Media/img15.jpeg" alt="Memory" loading="lazy" /></div>
+    <div class="gallery-item"><img src="Media/img16.jpeg" alt="Memory" loading="lazy" /></div>
+    <div class="gallery-item"><img src="Media/img17.jpeg" alt="Memory" loading="lazy" /></div>
+    <div class="gallery-item"><img src="Media/img18.jpeg" alt="Memory" loading="lazy" /></div>
+    <div class="gallery-item"><img src="Media/img19.jpeg" alt="Memory" loading="lazy" /></div>
+    <div class="gallery-item"><img src="Media/img20.jpeg" alt="Memory" loading="lazy" /></div>
+    <div class="gallery-item"><img src="Media/img21.jpeg" alt="Memory" loading="lazy" /></div>
+    <div class="gallery-item"><img src="Media/img22.jpeg" alt="Memory" loading="lazy" /></div>
+    <div class="gallery-item"><img src="Media/img23.jpeg" alt="Memory" loading="lazy" /></div>
+    <div class="gallery-item"><img src="Media/img24.jpeg" alt="Memory" loading="lazy" /></div>
+    <div class="gallery-item"><img src="Media/img25.jpeg" alt="Memory" loading="lazy" /></div>
+    <div class="gallery-item"><img src="Media/img26.jpeg" alt="Memory" loading="lazy" /></div>
+    <div class="gallery-item"><img src="Media/img27.jpeg" alt="Memory" loading="lazy" /></div>
+    <div class="gallery-item"><img src="Media/img28.jpeg" alt="Memory" loading="lazy" /></div>
+    <div class="gallery-item"><img src="Media/img29.jpeg" alt="Memory" loading="lazy" /></div>
+    <div class="gallery-item"><img src="Media/img30.jpeg" alt="Memory" loading="lazy" /></div>
+    <div class="gallery-item"><img src="Media/img31.jpeg" alt="Memory" loading="lazy" /></div>
+    <div class="gallery-item"><img src="Media/img32.jpeg" alt="Memory" loading="lazy" /></div>
+    <div class="gallery-item"><img src="Media/img33.jpeg" alt="Memory" loading="lazy" /></div>
+    <div class="gallery-item"><img src="Media/img34.jpeg" alt="Memory" loading="lazy" /></div>
+    <div class="gallery-item"><img src="Media/img35.jpeg" alt="Memory" loading="lazy" /></div>
+    <div class="gallery-item"><img src="Media/img36.jpeg" alt="Memory" loading="lazy" /></div>
+    <div class="gallery-item"><img src="Media/img37.jpeg" alt="Memory" loading="lazy" /></div>
+    <div class="gallery-item"><video src="Media/vid1.mp4" muted playsinline preload="metadata"></video></div>
+    <div class="gallery-item"><video src="Media/vid2.mp4" muted playsinline preload="metadata"></video></div>
+  </div>
+
+  <!-- Love Note -->
+  <div class="love-note">
+    <div class="love-note-card">
+      <h2>A Note For You 💌</h2>
+      <p>I love you so much my baby, I know things went a lil harsh for a couple of times for us, but you know, like I always say — I love you the most, I care for you the most, and you are the only thing I keep thinking about the whole day.</p>
+      <p>These small fights and harsh patches are nothing compared to what I feel for you and will never change what I feel for you.</p>
+      <p>I love you a lot baby, you'll always be my Valentine 😚😚😚</p>
+    </div>
+  </div>
+
+  <!-- Footer Message -->
+  <div class="gallery-footer">
+    <p>Forever & Always, my love 💗</p>
+  </div>
+
+  <!-- Fixed Back Button -->
+  <div class="gallery-back">
+    <button class="btn" onclick="window.location.href='index.html'">← Back to Valentine 💌</button>
+  </div>
+
+  <script>
+    // ——— Floating Hearts (same as main page) ———
+    const heartsBg = document.getElementById("heartsBg");
+    function spawnHeart() {
+      const heart = document.createElement("span");
+      heart.classList.add("floating-heart");
+      heart.textContent = ["💕","💖","💗","❤️","💘","💝","🩷"][Math.floor(Math.random()*7)];
+      heart.style.left = Math.random()*100 + "%";
+      heart.style.fontSize = (16 + Math.random()*22) + "px";
+      const dur = 6 + Math.random()*8;
+      heart.style.animationDuration = dur + "s";
+      heart.style.animationDelay = Math.random()*2 + "s";
+      heartsBg.appendChild(heart);
+      setTimeout(() => heart.remove(), (dur+2)*1000);
+    }
+    setInterval(spawnHeart, 500);
+    for (let i = 0; i < 8; i++) setTimeout(spawnHeart, i*250);
+
+    // ——— Scroll-triggered reveal animation ———
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry, i) => {
+        if (entry.isIntersecting) {
+          setTimeout(() => entry.target.classList.add("visible"), i * 60);
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.1 });
+
+    document.querySelectorAll(".gallery-item").forEach(item => observer.observe(item));
+
+    // ——— Video Play on Click ———
+    document.querySelectorAll(".gallery-item video").forEach(vid => {
+      vid.addEventListener("click", () => {
+        if (vid.paused) { vid.muted = false; vid.play(); }
+        else vid.pause();
+      });
+    });
+
+    // ——— Lightbox ———
+    document.querySelectorAll(".gallery-item img").forEach(img => {
+      img.style.cursor = "zoom-in";
+      img.addEventListener("click", () => {
+        const overlay = document.createElement("div");
+        overlay.classList.add("lightbox-overlay");
+        const bigImg = document.createElement("img");
+        bigImg.src = img.src;
+        bigImg.alt = img.alt;
+        const closeBtn = document.createElement("button");
+        closeBtn.classList.add("lightbox-close");
+        closeBtn.innerHTML = "×";
+        closeBtn.addEventListener("click", (e) => { e.stopPropagation(); overlay.remove(); });
+        overlay.addEventListener("click", () => overlay.remove());
+        overlay.appendChild(bigImg);
+        overlay.appendChild(closeBtn);
+        document.body.appendChild(overlay);
+      });
+    });
+
+    // ——— Lightbox for Videos ———
+    document.querySelectorAll(".gallery-item video").forEach(vid => {
+      vid.style.cursor = "pointer";
+      vid.addEventListener("click", (e) => {
+        e.stopPropagation();
+        const overlay = document.createElement("div");
+        overlay.classList.add("lightbox-overlay");
+        const bigVid = document.createElement("video");
+        bigVid.src = vid.src;
+        bigVid.controls = true;
+        bigVid.autoplay = true;
+        bigVid.style.maxWidth = "90vw";
+        bigVid.style.maxHeight = "85vh";
+        bigVid.style.borderRadius = "16px";
+        const closeBtn = document.createElement("button");
+        closeBtn.classList.add("lightbox-close");
+        closeBtn.innerHTML = "×";
+        closeBtn.addEventListener("click", (e2) => { e2.stopPropagation(); bigVid.pause(); overlay.remove(); });
+        overlay.addEventListener("click", (e2) => { if(e2.target === overlay){ bigVid.pause(); overlay.remove(); } });
+        overlay.appendChild(bigVid);
+        overlay.appendChild(closeBtn);
+        document.body.appendChild(overlay);
+      });
+    });
+  </script>
+</body>
+</html>

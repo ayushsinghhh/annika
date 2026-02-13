@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Will You Be My Valentine? 💕</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Password Gate -->
+  <div class="password-overlay" id="passwordOverlay">
+    <div class="password-card">
+      <p class="password-emoji">🔒💕</p>
+      <h2>Hi my babyyy!</h2>
+      <p class="password-desc">To look at this clingy lovey dovey website that I made for my baby, type the password:</p>
+      <div class="password-input-wrap">
+        <input type="password" id="passwordInput" placeholder="Type the magic word..." autocomplete="off" />
+        <button class="btn btn-yes" id="passwordSubmit">Let me in! 💖</button>
+      </div>
+      <p class="password-error hidden" id="passwordError">Wrong password babe, try again! 😜</p>
+      <p class="password-hint">Hint: you know what you have 😏</p>
+    </div>
+  </div>
+
+  <!-- Floating Hearts Background -->
+  <div class="hearts-bg" id="heartsBg"></div>
+
+  <!-- Main Valentine Card -->
+  <div class="container" id="mainContainer">
+    <!-- Initial Ask State -->
+    <div class="card" id="askCard">
+      <h1 class="title">Will You Be My Valentine?</h1>
+      <div class="gif-container">
+        <img
+          id="puppy-gif"
+          src="Media/please-pretty-please.webp"
+          alt="Pretty please"
+          class="puppy-gif"
+        />
+      </div>
+      <p class="subtitle">Pretty please? 🥺</p>
+      <div class="buttons">
+        <button class="btn btn-yes" id="yesBtn">Yes! 💖</button>
+        <button class="btn btn-no" id="noBtn">No 💔</button>
+      </div>
+    </div>
+
+    <!-- Yes State (hidden initially) -->
+    <div class="card hidden" id="yesCard">
+      <h1 class="title celebration-title">Yaaay! 😚😚😚🎉💕</h1>
+      <div class="gif-container">
+        <img
+          src="Media/peachandgoma-goma.gif"
+          alt="Peach and Goma celebrate"
+          class="puppy-gif"
+        />
+      </div>
+      <p class="love-message">I knew you'd say yes! After all, I am so romantic and hot and funny and handsome 😎😎</p>
+      <p class="sub-love">I love you so much baby 💗✨</p>
+      <button class="btn btn-gallery" id="galleryBtn">See Our Memories Together 📸</button>
+    </div>
+  </div>
+
+  <!-- "Nice Try" Popup -->
+  <div class="popup-overlay hidden" id="popupOverlay">
+    <div class="popup">
+      <p class="popup-emoji">😏</p>
+      <h2>Nice try!</h2>
+      <p>But that's not an option.<br/>Try the other button! 💖</p>
+      <button class="btn btn-popup-close" id="popupClose">Fine... 😤</button>
+    </div>
+  </div>
+
+  <!-- Confetti Canvas -->
+  <canvas id="confettiCanvas"></canvas>
+
+  <script src="script.js"></script>
+</body>
+</html>
